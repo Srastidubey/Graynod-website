@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<!-- saved from url=(0049)file:///C:/srasti/Placementadda_new/subject.html# -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CUSTOME CSS  -->
+  <link rel="stylesheet" href="./992_files/style.css">
+  <!-- BOOTSTRAP CSS  -->
+  <link rel="stylesheet" href="./992_files/bootstrap.min.css">
+  <!-- FLAT ICONS -->
+  <link rel="stylesheet" href="./992_files/uicons-regular-rounded.css">
+  <link rel="stylesheet" href="./992_files/uicons-solid-rounded.css">
+  <link rel="stylesheet" href="./992_files/uicons-regular-straight.css">
+  <!-- GOGGLE ICON-->
+  <link rel="stylesheet" href="./992_files/icon">
+  <title>PlacementAdda Subjects</title>
+<style>
+
+</style></head>
+
+<body>
+
+  <!-- NAVBAR START-->
+  <div class="navbar d-flex justify-content-between align-items-center">
+    <a href="file:///C:/srasti/Placementadda_new/subject.html"><img src="./992_files/logo.png"></a>
+    <form class="form-inline position-relative search_boxs">
+      <i class="fi fi-rr-search search_icon2 lh-0"></i>
+      <input class=" font-14 font-400 mx-0 search_massage" type="search" placeholder="Search here...">
+    </form>
+    <div class="user_profile d-flex justify-content-between align-items-center">
+      <div class="d-flex align-items-center">
+        <div class="">
+          <img src="./992_files/Ellipse 1.png" class="round-img">
+        </div>
+        <div class="mx-0 ms-3">
+          <h3 class="font-18 font-500 text-black user-name">Rahil Kothari</h3>
+          <p class="peragraph font-500  text-black mb-0">#316</p>
+        </div>
+      </div>
+      <a href="file:///C:/srasti/Placementadda_new/subject.html#" class="notification_btn" onclick="notification_controller()">
+        <img src="./992_files/notification.svg">
+      </a>
+      <a href="file:///C:/srasti/Placementadda_new/subject.html#" class="leaderboard_btn" onclick="leaderboard_controller()">
+        <img src="./992_files/leader.svg">
+      </a>
+    </div>
+  </div>
+  <!-- NAVBAR END-->
+
+  <!-- DASHBOARD -->
+  <div class="Dashboard d-flex">
+    <!-- LEFT SIDEBAR START -->
+    <div id="mySidebar" class="sidebar" onmouseover="toggleSidebar()" onmouseout="toggleSidebar()">
+      <div class="side-navbar">
+        <a href="file:///C:/srasti/Placementadda_new/index.html" class="sidebar_nav d-flex align-items-center active">
+          <span class="item-icon d-flex justify-content-center align-items-center"><img src="./992_files/Home.svg"></span>
+          <span class="nav_heading font-15 font-500"> Home</span>
+        </a>
+        <a href="file:///C:/srasti/Placementadda_new/timeline.html" class="sidebar_nav d-flex align-items-center box-hover">
+          <span class="item-icon d-flex justify-content-center align-items-center"><img src="./992_files/Timeline.svg"></span>
+          <span class="nav_heading font-15 font-500"> Timeline</span>
+        </a>
+        <a href="file:///C:/srasti/Placementadda_new/discussion.html" class="sidebar_nav d-flex align-items-center box-hover">
+          <span class="item-icon d-flex justify-content-center align-items-center"><img src="./992_files/Discussion.svg"></span>
+          <span class="nav_heading font-15 font-500"> Discussion Form</span>
+        </a>
+        <a href="file:///C:/srasti/Placementadda_new/jobs.html" class="sidebar_nav d-flex align-items-center box-hover">
+          <span class="item-icon d-flex justify-content-center align-items-center"><img src="./992_files/job_alert.svg"></span>
+          <span class="nav_heading font-15 font-500"> Job Alert</span>
+        </a>
+        <a href="file:///C:/srasti/Placementadda_new/subject.html#" class="sidebar_nav d-flex align-items-center box-hover">
+          <span class="item-icon d-flex justify-content-center align-items-center"><img src="./992_files/Training.svg"></span>
+          <span class="nav_heading font-15 font-500">Training</span>
+        </a>
+        <a href="file:///C:/srasti/Placementadda_new/subject.html#" class="sidebar_nav d-flex align-items-center box-hover">
+          <span class="item-icon d-flex justify-content-center align-items-center"><img src="./992_files/history.svg"></span>
+          <span class="nav_heading font-15 font-500">History</span>
+        </a>
+        <a href="file:///C:/srasti/Placementadda_new/subject.html#" class="sidebar_nav d-flex align-items-center box-hover">
+          <span class="item-icon d-flex justify-content-center align-items-center"><img src="./992_files/transaction.svg"></span>
+          <span class="nav_heading font-15 font-500">Transactions</span>
+        </a>
+      </div>
+      <div class="side_navbar_bottom" id="bottom_option" style="display: none;">
+        <a href="file:///C:/srasti/Placementadda_new/subject.html#" class="font-13 font-700 primary d-flex flex-column align-items-center justify-content-center">
+          <span class="bottom_icon d-flex justify-content-center align-items-center">
+            <img src="./992_files/help.svg">
+          </span>
+          <span class="icon-text">Help</span>
+        </a>
+        <a href="file:///C:/srasti/Placementadda_new/subject.html#" class="font-13 font-700 primary d-flex flex-column align-items-center justify-content-center">
+          <span class="bottom_icon d-flex justify-content-center align-items-center">
+            <img src="./992_files/about_us.svg">
+          </span>
+          <span class="icon-text">About us</span>
+        </a>
+        <a href="file:///C:/srasti/Placementadda_new/subject.html#" class="font-13 font-700 primary d-flex flex-column align-items-center justify-content-center">
+          <span class="bottom_icon d-flex justify-content-center align-items-center">
+            <img src="./992_files/faqs.svg">
+          </span>
+          <span class="icon-text">FAQ</span>
+        </a>
+      </div>
+    </div>
+    <!-- LEFT SIDEBAR END -->
+
+    <!-- MIDDLE CONTENT START -->
+    <div id="main" class="main subject_page">
+      <div class="dashboard_title">
+        <nav aria-label="breadcrumb" class="font-21 font-500 primary mb-0 lh-36">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="file:///C:/srasti/Placementadda_new/index.html" class="primary">Home</a></li>
+            <li class="breadcrumb-item active light" aria-current="page">Subjects</li>
+          </ol>
+        </nav>
+      </div>
+      <div class="subject_section">
+        <div class="row">
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+          <div class="col-md-3 bootstrap_cards">
+            <a href="file:///C:/srasti/Placementadda_new/subjectdetails.html" class="subject_card d-flex align-items-center">
+              <img src="./992_files/subject.svg">
+              <h3 class="subject_heading font-19 font-600 dark mb-0">Subjects</h3>
+              <span class="right_arrow d-flex justify-content-center align-items-center ms-auto">
+                <img src="./992_files/rightarrow.svg">
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- MIDDLE CONTENT END -->
+
+  <!-- RIGHT SIDE START-->
+  <div class="right-sidebar" id="rightbar" style="width: 0px;">
+    <!-- NOTIFICATION SECTION -->
+    <div class="notifications" id="noti" style="transform: translateX(100%);">
+      <div class="notification_title d-flex justify-content-between align-items-center">
+        <h5 class="font-17 font-500 primary mb-0">
+          Notifications</h5>
+        <a href="file:///C:/srasti/Placementadda_new/subject.html#" class="right_menu_toggle p-0">
+          <img src="./992_files/closebtn.svg" onclick="notification_controller()">
+        </a>
+      </div>
+      <h4 class="notification_heading font-14 font-500 primary">Today</h4>
+      <div class="notification_cards">
+        <div class="notification_details d-flex  align-items-center">
+          <div class="batches_img d-flex justify-content-center align-items-center">
+            <img src="./992_files/batches_.svg">
+          </div>
+          <div class="batches">
+            <div class="batches_heading d-flex align-items-center">
+              <h3 class="font-14 font-500 primary mb-0">New Batches</h3>
+              <h4 class="font-11 font-400 secondary mb-0">2 Hours Ago</h4>
+            </div>
+            <h5 class="font-13 font-400 primary lh-16 mb-0">All New Batches of C <br>
+              language starts from 17 <br>
+              Dec 2020</h5>
+          </div>
+          <div class="dropdown  d-flex justify-content-center align-items-center" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fi fi-rr-menu-dots-vertical font-18 secondary"></i>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Another action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Something else here</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="notification_details d-flex  align-items-center">
+          <div class="batches_img d-flex justify-content-center align-items-center">
+            <img src="./992_files/batches_.svg">
+          </div>
+          <div class="batches">
+            <div class="batches_heading d-flex align-items-center">
+              <h3 class="font-14 font-500 primary mb-0">New Batches</h3>
+              <h4 class="font-11 font-400 secondary mb-0">2 Hours Ago</h4>
+            </div>
+            <h5 class="font-13 font-400 primary lh-16 mb-0">All New Batches of C <br>
+              language starts from 17 <br>
+              Dec 2020</h5>
+          </div>
+          <div class="dropdown  d-flex justify-content-center align-items-center" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fi fi-rr-menu-dots-vertical font-18 secondary"></i>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Another action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Something else here</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="notification_details d-flex  align-items-center">
+          <div class="batches_img d-flex justify-content-center align-items-center">
+            <img src="./992_files/batches_.svg">
+          </div>
+          <div class="batches">
+            <div class="batches_heading d-flex align-items-center">
+              <h3 class="font-14 font-500 primary mb-0">New Batches</h3>
+              <h4 class="font-11 font-400 secondary mb-0">2 Hours Ago</h4>
+            </div>
+            <h5 class="font-13 font-400 primary lh-16 mb-0">All New Batches of C <br>
+              language starts from 17 <br>
+              Dec 2020</h5>
+          </div>
+          <div class="dropdown  d-flex justify-content-center align-items-center" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fi fi-rr-menu-dots-vertical font-18 secondary"></i>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Another action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Something else here</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="notification_details d-flex  align-items-center">
+          <div class="batches_img d-flex justify-content-center align-items-center">
+            <img src="./992_files/batches_.svg">
+          </div>
+          <div class="batches">
+            <div class="batches_heading d-flex align-items-center">
+              <h3 class="font-14 font-500 primary mb-0">New Batches</h3>
+              <h4 class="font-11 font-400 secondary mb-0">2 Hours Ago</h4>
+            </div>
+            <h5 class="font-13 font-400 primary lh-16 mb-0">All New Batches of C <br>
+              language starts from 17 <br>
+              Dec 2020</h5>
+          </div>
+          <div class="dropdown  d-flex justify-content-center align-items-center" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fi fi-rr-menu-dots-vertical font-18 secondary"></i>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Another action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Something else here</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="notification_details d-flex  align-items-center">
+          <div class="batches_img d-flex justify-content-center align-items-center">
+            <img src="./992_files/batches_.svg">
+          </div>
+          <div class="batches">
+            <div class="batches_heading d-flex align-items-center">
+              <h3 class="font-14 font-500 primary mb-0">New Batches</h3>
+              <h4 class="font-11 font-400 secondary mb-0">2 Hours Ago</h4>
+            </div>
+            <h5 class="font-13 font-400 primary lh-16 mb-0">All New Batches of C <br>
+              language starts from 17 <br>
+              Dec 2020</h5>
+          </div>
+          <div class="dropdown  d-flex justify-content-center align-items-center" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fi fi-rr-menu-dots-vertical font-18 secondary"></i>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Another action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Something else here</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="notification_details d-flex  align-items-center">
+          <div class="batches_img d-flex justify-content-center align-items-center">
+            <img src="./992_files/batches_.svg">
+          </div>
+          <div class="batches">
+            <div class="batches_heading d-flex align-items-center">
+              <h3 class="font-14 font-500 primary mb-0">New Batches</h3>
+              <h4 class="font-11 font-400 secondary mb-0">2 Hours Ago</h4>
+            </div>
+            <h5 class="font-13 font-400 primary lh-16 mb-0">All New Batches of C <br>
+              language starts from 17 <br>
+              Dec 2020</h5>
+          </div>
+          <div class="dropdown  d-flex justify-content-center align-items-center" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fi fi-rr-menu-dots-vertical font-18 secondary"></i>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Another action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Something else here</a></li>
+            </ul>
+          </div>
+        </div>
+        <h4 class="notification_heading font-14 font-500 primary">Yesterday</h4>
+        <div class="notification_details d-flex  align-items-center">
+          <div class="batches_img d-flex justify-content-center align-items-center">
+            <img src="./992_files/batches_.svg">
+          </div>
+
+          <div class="batches">
+            <div class="batches_heading d-flex align-items-center">
+              <h3 class="font-14 font-500 primary mb-0">New Batches</h3>
+              <h4 class="font-11 font-400 secondary mb-0">2 Hours Ago</h4>
+            </div>
+            <h5 class="font-13 font-400 primary lh-16 mb-0">All New Batches of C <br>
+              language starts from 17 <br>
+              Dec 2020</h5>
+          </div>
+          <div class="dropdown  d-flex justify-content-center align-items-center" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fi fi-rr-menu-dots-vertical font-18 secondary"></i>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Another action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Something else here</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="notification_details d-flex  align-items-center">
+          <div class="batches_img d-flex justify-content-center align-items-center">
+            <img src="./992_files/batches_.svg">
+          </div>
+
+          <div class="batches">
+            <div class="batches_heading d-flex align-items-center">
+              <h3 class="font-14 font-500 primary mb-0">New Batches</h3>
+              <h4 class="font-11 font-400 secondary mb-0">2 Hours Ago</h4>
+            </div>
+            <h5 class="font-13 font-400 primary lh-16 mb-0">All New Batches of C <br>
+              language starts from 17 <br>
+              Dec 2020</h5>
+          </div>
+          <div class="dropdown  d-flex justify-content-center align-items-center" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fi fi-rr-menu-dots-vertical font-18 secondary"></i>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Another action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Something else here</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="notification_details d-flex  align-items-center">
+          <div class="batches_img d-flex justify-content-center align-items-center">
+            <img src="./992_files/batches_.svg">
+          </div>
+
+          <div class="batches">
+            <div class="batches_heading d-flex align-items-center">
+              <h3 class="font-14 font-500 primary mb-0">New Batches</h3>
+              <h4 class="font-11 font-400 secondary mb-0">2 Hours Ago</h4>
+            </div>
+            <h5 class="font-13 font-400 primary lh-16 mb-0">All New Batches of C <br>
+              language starts from 17 <br>
+              Dec 2020</h5>
+          </div>
+          <div class="dropdown  d-flex justify-content-center align-items-center" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fi fi-rr-menu-dots-vertical font-18 secondary"></i>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Another action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Something else here</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="notification_details d-flex  align-items-center">
+          <div class="batches_img d-flex justify-content-center align-items-center">
+            <img src="./992_files/batches_.svg">
+          </div>
+
+          <div class="batches">
+            <div class="batches_heading d-flex align-items-center">
+              <h3 class="font-14 font-500 primary mb-0">New Batches</h3>
+              <h4 class="font-11 font-400 secondary mb-0">2 Hours Ago</h4>
+            </div>
+            <h5 class="font-13 font-400 primary lh-16 mb-0">All New Batches of C <br>
+              language starts from 17 <br>
+              Dec 2020</h5>
+          </div>
+          <div class="dropdown  d-flex justify-content-center align-items-center" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fi fi-rr-menu-dots-vertical font-18 secondary"></i>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Another action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Something else here</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="notification_details d-flex  align-items-center">
+          <div class="batches_img d-flex justify-content-center align-items-center">
+            <img src="./992_files/batches_.svg">
+          </div>
+
+          <div class="batches">
+            <div class="batches_heading d-flex align-items-center">
+              <h3 class="font-14 font-500 primary mb-0">New Batches</h3>
+              <h4 class="font-11 font-400 secondary mb-0">2 Hours Ago</h4>
+            </div>
+            <h5 class="font-13 font-400 primary lh-16 mb-0">All New Batches of C <br>
+              language starts from 17 <br>
+              Dec 2020</h5>
+          </div>
+          <div class="dropdown  d-flex justify-content-center align-items-center" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fi fi-rr-menu-dots-vertical font-18 secondary"></i>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Another action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Something else here</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="notification_details d-flex  align-items-center">
+          <div class="batches_img d-flex justify-content-center align-items-center">
+            <img src="./992_files/batches_.svg">
+          </div>
+
+          <div class="batches">
+            <div class="batches_heading d-flex align-items-center">
+              <h3 class="font-14 font-500 primary mb-0">New Batches</h3>
+              <h4 class="font-11 font-400 secondary mb-0">2 Hours Ago</h4>
+            </div>
+            <h5 class="font-13 font-400 primary lh-16 mb-0">All New Batches of C <br>
+              language starts from 17 <br>
+              Dec 2020</h5>
+          </div>
+          <div class="dropdown  d-flex justify-content-center align-items-center" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fi fi-rr-menu-dots-vertical font-18 secondary"></i>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Another action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Something else here</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="notification_details d-flex  align-items-center">
+          <div class="batches_img d-flex justify-content-center align-items-center">
+            <img src="./992_files/batches_.svg">
+          </div>
+
+          <div class="batches">
+            <div class="batches_heading d-flex align-items-center">
+              <h3 class="font-14 font-500 primary mb-0">New Batches</h3>
+              <h4 class="font-11 font-400 secondary mb-0">2 Hours Ago</h4>
+            </div>
+            <h5 class="font-13 font-400 primary lh-16 mb-0">All New Batches of C <br>
+              language starts from 17 <br>
+              Dec 2020</h5>
+          </div>
+          <div class="dropdown  d-flex justify-content-center align-items-center" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fi fi-rr-menu-dots-vertical font-18 secondary"></i>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Another action</a></li>
+              <li><a class="dropdown-item" href="file:///C:/srasti/Placementadda_new/subject.html#">Something else here</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- END -->
+    <!-- LEADERBOARD SECTION START -->
+    <div class="leaderboard" id="leader" style="transform: translateX(100%);">
+      <div class="Leaderboard_title d-flex justify-content-between align-items-center">
+        <h5 class="font-17 font-500 primary mb-0">
+          Leaderboard</h5>
+        <a href="file:///C:/srasti/Placementadda_new/subject.html#" class="right_menu_toggle1 p-0">
+          <img src="./992_files/closebtn.svg" onclick="leaderboard_controller()">
+        </a>
+      </div>
+      <div class="leader_rank d-flex justify-content-between align-items-baseline">
+        <div class="d-flex align-items-center flex-column position-relative">
+          <img src="./992_files/Image.png" class="rank_2">
+          <img src="./992_files/leader2.png">
+          <h3 class="font-15 font-600 primary mb-1">Jignesh Patel</h3>
+          <h5 class="font-13 font-600 success mb-0">965874.22</h5>
+          <h4 class="font-11 font-500 primary mb-1">Points</h4>
+
+        </div>
+        <div class="d-flex align-items-center flex-column position-relative">
+          <img src="./992_files/Image-1.png" class="rank_1">
+          <img src="./992_files/leader1.png">
+          <h3 class="font-15 font-600 primary mb-1">Jignesh Patel</h3>
+          <h5 class="font-13 font-600 success mb-0">965874.22</h5>
+          <h4 class="font-11 font-500 primary mb-1">Points</h4>
+        </div>
+        <div class="d-flex align-items-center flex-column position-relative">
+          <img src="./992_files/Image-2.png" class="rank_3">
+          <img src="./992_files/leader3.png">
+          <h3 class="font-15 font-600 primary mb-1">Jignesh Patel</h3>
+          <h5 class="font-13 font-600 success mb-0">965874.22</h5>
+          <h4 class="font-11 font-500 primary mb-1">Points</h4>
+        </div>
+      </div>
+      <div class="w-100">
+        <div class="leaderboard_details d-flex  align-items-center">
+          <img src="./992_files/leaderboard_img.png">
+          <div class="leader_batches">
+            <h3 class="font-15 font-500 primary">Meena Dharamveer</h3>
+            <div class="d-flex">
+              <h5 class="font-13 font-600 success lh-16 mb-0">965874.22</h5>
+              <h5 class="font-13 font-500 primary lh-16 mb-0 mx-1">Points</h5>
+            </div>
+          </div>
+          <div class="">
+            <h3 class="font-17 font-500 primary mb-0"># 1</h3>
+          </div>
+        </div>
+        <div class="leaderboard_details d-flex  align-items-center">
+          <img src="./992_files/leaderboard_img.png">
+          <div class="leader_batches">
+            <h3 class="font-15 font-500 primary">Meena Dharamveer</h3>
+            <div class="d-flex">
+              <h5 class="font-13 font-600 success lh-16 mb-0">965874.22</h5>
+              <h5 class="font-13 font-500 primary lh-16 mb-0 mx-1">Points</h5>
+            </div>
+          </div>
+          <div class="">
+            <h3 class="font-17 font-500 primary mb-0"># 1</h3>
+          </div>
+        </div>
+        <div class="leaderboard_details d-flex  align-items-center">
+          <img src="./992_files/leaderboard_img.png">
+          <div class="leader_batches">
+            <h3 class="font-15 font-500 primary">Meena Dharamveer</h3>
+            <div class="d-flex">
+              <h5 class="font-13 font-600 success lh-16 mb-0">965874.22</h5>
+              <h5 class="font-13 font-500 primary lh-16 mb-0 mx-1">Points</h5>
+            </div>
+          </div>
+          <div class="">
+            <h3 class="font-17 font-500 primary mb-0"># 1</h3>
+          </div>
+        </div>
+        <div class="leaderboard_details d-flex  align-items-center">
+          <img src="./992_files/leaderboard_img.png">
+          <div class="leader_batches">
+            <h3 class="font-15 font-500 primary">Meena Dharamveer</h3>
+            <div class="d-flex">
+              <h5 class="font-13 font-600 success lh-16 mb-0">965874.22</h5>
+              <h5 class="font-13 font-500 primary lh-16 mb-0 mx-1">Points</h5>
+            </div>
+          </div>
+          <div class="">
+            <h3 class="font-17 font-500 primary mb-0"># 1</h3>
+          </div>
+        </div>
+        <div class="leaderboard_details d-flex  align-items-center">
+          <img src="./992_files/leaderboard_img.png">
+          <div class="leader_batches">
+            <h3 class="font-15 font-500 primary">Meena Dharamveer</h3>
+            <div class="d-flex">
+              <h5 class="font-13 font-600 success lh-16 mb-0">965874.22</h5>
+              <h5 class="font-13 font-500 primary lh-16 mb-0 mx-1">Points</h5>
+            </div>
+          </div>
+          <div class="">
+            <h3 class="font-17 font-500 primary mb-0"># 1</h3>
+          </div>
+        </div>
+        <div class="leaderboard_details d-flex  align-items-center">
+          <img src="./992_files/leaderboard_img.png">
+          <div class="leader_batches">
+            <h3 class="font-15 font-500 primary">Meena Dharamveer</h3>
+            <div class="d-flex">
+              <h5 class="font-13 font-600 success lh-16 mb-0">965874.22</h5>
+              <h5 class="font-13 font-500 primary lh-16 mb-0 mx-1">Points</h5>
+            </div>
+          </div>
+          <div class="">
+            <h3 class="font-17 font-500 primary mb-0"># 1</h3>
+          </div>
+        </div>
+        <div class="leaderboard_details d-flex  align-items-center">
+          <img src="./992_files/leaderboard_img.png">
+          <div class="leader_batches">
+            <h3 class="font-15 font-500 primary">Meena Dharamveer</h3>
+            <div class="d-flex">
+              <h5 class="font-13 font-600 success lh-16 mb-0">965874.22</h5>
+              <h5 class="font-13 font-500 primary lh-16 mb-0 mx-1">Points</h5>
+            </div>
+          </div>
+          <div class="">
+            <h3 class="font-17 font-500 primary mb-0"># 1</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- END -->
+  </div>
+  <!-- RIGHT SIDE END -->
+  </div>
+  <!--DASHBOARD END -->
+
+  <!-- scripts links -->
+  <script src="./992_files/bootstrap.bundle.min.js.download"></script>
+  <script src="./992_files/jquery.js.download"></script>
+  <script src="./992_files/sidebar.js.download"></script>
+
+
+  <script>
+    // RIGHT SIDE BAR SCRIPT
+    var notification = false;
+    var leaderboard = false;
+    function notification_controller() {
+      // opening fresh notofication bar
+      if (notification == false && leaderboard == false) {
+        console.log(notification);
+        document.getElementById("noti").style.transform = "translateX(0%)";
+        document.getElementById("rightbar").style.width = "346px";
+        notification = true;
+      }
+      else if (notification == false && leaderboard == true)
+      //   close leader open noti
+      {
+        console.log(notification);
+        console.log(leaderboard);
+        document.getElementById("noti").style.transform = "translateX(0%)";
+        document.getElementById("leader").style.transform = "translateX(100%)";
+        notification = true;
+        leaderboard = false;
+      }
+      else if (notification == true && leaderboard == false)
+      //   close noti 
+      {
+        console.log(notification);
+        document.getElementById("noti").style.transform = "translateX(100%)";
+        document.getElementById("rightbar").style.width = "0px";
+        notification = false;
+      }
+    }
+    function leaderboard_controller() {
+      if (notification == false && leaderboard == false) {
+        console.log(leaderboard);
+        document.getElementById("leader").style.transform = "translateX(0%)";
+        document.getElementById("rightbar").style.width = "346px";
+
+        leaderboard = true;
+      }
+      else if (notification == true && leaderboard == false) {
+        console.log(notification);
+        console.log(leaderboard);
+        document.getElementById("leader").style.transform = "translateX(0%)";
+        document.getElementById("noti").style.transform = "translateX(100%)";
+        notification = false;
+        leaderboard = true;
+
+      }
+      else if (notification == false && leaderboard == true) {
+        console.log(leaderboard);
+        document.getElementById("leader").style.transform = "translateX(100%)";
+        document.getElementById("rightbar").style.width = "0px";
+
+
+        leaderboard = false;
+      }
+    }
+
+  </script>
+
+
+
+</body></html>
